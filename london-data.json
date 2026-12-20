@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "entries": [
   {
    "name": "Matisse: Joy",
@@ -24,7 +24,7 @@
    "url": "https://lightroom.uk"
   },
   {
-   "name": "David Bowie: You Are Not Alone",
+   "name": "David Bowie: You're Not Alone",
    "where": "Lightroom, King's Cross",
    "opens": "2026-04-22",
    "closes": "2027-04-10",
@@ -334,13 +334,13 @@
   {
    "name": "Canary Wharf Winter Lights",
    "where": "Canary Wharf",
-   "opens": null,
-   "closes": null,
+   "opens": "2027-01-19",
+   "closes": "2027-01-30",
    "type": "Light trail",
-   "price": null,
-   "mode": "check",
-   "notes": "Usually in January. 2027 dates not checked.",
-   "url": "https://www.ianvisits.co.uk/calendar/"
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Free trail, 19 to 30 Jan 2027 according to Secret London. The artist line-up is due to be announced in January.",
+   "url": "https://secretldn.com/canary-wharf-winter-lights-2027/"
   },
   {
    "name": "House of Dreamers",
@@ -807,12 +807,12 @@
   {
    "name": "The Nue Black Aesthetic",
    "where": "Design Museum, Kensington",
-   "opens": null,
+   "opens": "2026-11-06",
    "closes": "2027-08-08",
    "type": "Exhibition",
-   "price": null,
+   "price": "£15.29",
    "mode": "dated",
-   "notes": "Ticketed, Level -1. Opening date not found.",
+   "notes": "Ticketed, Level -1. Opened 6 Nov 2026. Price from Londonist.",
    "url": "https://designmuseum.org/exhibitions"
   },
   {
@@ -821,9 +821,9 @@
    "opens": "2026-11-24",
    "closes": "2027-03-14",
    "type": "Exhibition",
-   "price": null,
+   "price": "£19",
    "mode": "dated",
-   "notes": "Price not shown on Southbank Centre's page.",
+   "notes": "Price from Londonist. Southbank Centre's page doesn't show one.",
    "url": "https://www.southbankcentre.co.uk/whats-on/art-exhibitions"
   },
   {
@@ -966,7 +966,7 @@
    "type": "Immersive",
    "price": "from £39",
    "mode": "dated",
-   "notes": "Fever lists 16 Feb to 6 Jun 2027, from £48.",
+   "notes": "Fever now lists 2 Mar to 6 Jun 2027, from £48. Immersive Rumours and the earlier note have the run starting 16 Feb. Secret Cinema's new permanent home is on the Greenwich Peninsula.",
    "url": "https://www.immersiverumours.com/current-shows-london"
   },
   {
@@ -1032,7 +1032,7 @@
    "type": "Immersive",
    "price": "from £28.50",
    "mode": "dated",
-   "notes": "ExCeL lists it to 31 Dec 2026. Fever lists it to 12 Mar 2027.",
+   "notes": "ExCeL lists it to 31 Dec 2026. Fever now lists it to 18 Mar 2027, from £20.50.",
    "url": "https://www.excel.london/whats-on"
   },
   {
@@ -1065,7 +1065,7 @@
    "type": "Cocktail experience",
    "price": "from £39.99",
    "mode": "always",
-   "notes": "Wild West cocktail experience. I couldn't confirm an age limit.",
+   "notes": "Wild West cocktail experience. Christmas storyline runs 24 Nov to 3 Jan (DesignMyNight, from £38; Fever from £41.04). I couldn't confirm an age limit.",
    "url": "https://www.immersiverumours.com/current-shows-london"
   },
   {
@@ -1076,7 +1076,7 @@
    "type": "Cocktail experience",
    "price": "from £39.99",
    "mode": "always",
-   "notes": "Prison-themed immersive cocktail experience. I couldn't confirm an age limit.",
+   "notes": "Prison-themed immersive cocktail experience. Christmas show, The Christmas Pardon, runs 24 Nov to 3 Jan (DesignMyNight, from £51). I couldn't confirm an age limit.",
    "url": "https://www.immersiverumours.com/current-shows-london"
   },
   {
@@ -1087,7 +1087,7 @@
    "type": "Cocktail experience",
    "price": "from £40",
    "mode": "always",
-   "notes": "Fever calls it AVORA: A New World. I couldn't confirm an age limit.",
+   "notes": "Fever calls it AVORA: A New World. Sci-fi frozen-planet story, 3 Nov to 10 Jan, from £44.50 with three cocktails (DesignMyNight). I couldn't confirm an age limit.",
    "url": "https://www.immersiverumours.com/current-shows-london"
   },
   {
@@ -1098,7 +1098,7 @@
    "type": "Cocktail experience",
    "price": "from £48",
    "mode": "always",
-   "notes": "Dining and cocktail experience. I couldn't confirm an age limit.",
+   "notes": "Wizarding prison with a live-actor Christmas story, 3 Nov to 10 Jan, from £48 (DesignMyNight). I couldn't confirm an age limit.",
    "url": "https://www.immersiverumours.com/current-shows-london"
   },
   {
@@ -1135,15 +1135,455 @@
    "url": "https://feverup.com/en/london"
   },
   {
-   "name": "LEGO exhibition (title TBC)",
+   "name": "The LEGO Exhibition: Building Worlds",
    "where": "Design Museum, Kensington",
+   "opens": "2027-05-31",
+   "closes": "2028-04-23",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "Dates from Time Out. Price not announced, more details to come nearer the opening.",
+   "url": "https://designmuseum.org/exhibitions"
+  },
+  {
+   "name": "Frameless Lates",
+   "where": "Frameless, Marble Arch",
+   "opens": "2026-12-26",
+   "closes": "2026-12-26",
+   "type": "Adults-only",
+   "price": "from £20",
+   "mode": "dated",
+   "notes": "Over 18s only, ID may be required. 6pm to 10pm. £25 on the day. DesignMyNight says it runs every Friday and Saturday night, but lists only this one date.",
+   "url": "https://www.designmynight.com/london/whats-on/immersive/frameless-lates-1"
+  },
+  {
+   "name": "Christmas at Kew",
+   "where": "Kew Gardens",
+   "opens": null,
+   "closes": "2027-01-03",
+   "type": "Light trail",
+   "price": "£29.50 to £37",
+   "mode": "dated",
+   "notes": "Festive light trail on selected dates until 3 Jan 2027. Adult ticket is £37 on peak dates or £29.50 off-peak. The two adults-only evenings (3 and 9 Dec) have passed. Booking in advance only.",
+   "url": "https://www.kew.org/christmas"
+  },
+  {
+   "name": "Line of Duty: Operation Echo",
+   "where": "Central London (start point not released)",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": null,
+   "mode": "check",
+   "notes": "Phone-led city trail: teams of 2 to 8 follow evidence trails for 2 to 3 hours (about 4 to 5 km), meet AC-12 characters and present their case. Expected early 2027 around series 7. Price not announced, a waitlist is open.",
+   "url": "https://www.designmynight.com/london/blog/line-of-duty-experience"
+  },
+  {
+   "name": "The Beatles at 3 Savile Row",
+   "where": "3 Savile Row, central London",
    "opens": null,
    "closes": null,
    "type": "Exhibition",
    "price": null,
    "mode": "check",
-   "notes": "Time Out says a first-of-its-kind LEGO show is coming. Dates and price not listed.",
-   "url": "https://designmuseum.org/exhibitions"
+   "notes": "First official Beatles fan experience, at the former Apple HQ where the rooftop concert happened. Opens in 2027, no date or price yet. Sign-up for ticket news is open.",
+   "url": "https://www.visitlondon.com/blog/london-beatles-experience"
+  },
+  {
+   "name": "The Grinch (immersive Christmas experience)",
+   "where": "Venue not announced",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": null,
+   "mode": "check",
+   "notes": "Limited run, for all ages. Opens winter 2027 (WhatsOnStage's headline says November 2027). Sign-up for first access to tickets is open.",
+   "url": "https://www.visitlondon.com/blog/grinch-experience-london"
+  },
+  {
+   "name": "Vanessa Bell & Duncan Grant: Inside Bloomsbury",
+   "where": "Tate Britain, Millbank",
+   "opens": "2026-11-12",
+   "closes": "2027-04-11",
+   "type": "Exhibition",
+   "price": "£20",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://www.tate.org.uk"
+  },
+  {
+   "name": "Constantinople to Istanbul: One City, Two Empires",
+   "where": "V&A South Kensington",
+   "opens": "2026-11-07",
+   "closes": "2027-05-09",
+   "type": "Exhibition",
+   "price": "£25 to £27",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://www.vam.ac.uk"
+  },
+  {
+   "name": "Through Our Eyes: Sámi Art and Culture",
+   "where": "Somerset House, Strand",
+   "opens": "2026-11-06",
+   "closes": "2027-02-07",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://www.somersethouse.org.uk"
+  },
+  {
+   "name": "Arcadia (John Akomfrah)",
+   "where": "Natural History Museum, South Kensington",
+   "opens": "2026-11-06",
+   "closes": "2027-05-03",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://www.nhm.ac.uk"
+  },
+  {
+   "name": "Tradition/Rebellion: Coming-of-Age Style in Kitakyushu",
+   "where": "Japan House London, Kensington",
+   "opens": "2026-11-11",
+   "closes": "2027-04-18",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://www.japanhouselondon.uk"
+  },
+  {
+   "name": "Where We Grow",
+   "where": "Foundling Museum",
+   "opens": "2026-11-17",
+   "closes": "2027-04-18",
+   "type": "Exhibition",
+   "price": "£13.50",
+   "mode": "dated",
+   "notes": "Price includes museum admission. Found in Londonist's Nov and Dec roundup.",
+   "url": "https://foundlingmuseum.org.uk"
+  },
+  {
+   "name": "Tove Jansson and her Families",
+   "where": "Quentin Blake Centre for Illustration",
+   "opens": "2026-11-21",
+   "closes": "2027-05-09",
+   "type": "Exhibition",
+   "price": "£15",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://londonist.com/london/art-and-photography/the-top-exhibitions-to-see-in-london-november-and-december-2026"
+  },
+  {
+   "name": "Peter Blake: In The Studio",
+   "where": "Pitzhanger, Ealing",
+   "opens": "2026-11-25",
+   "closes": "2027-04-18",
+   "type": "Exhibition",
+   "price": "£17",
+   "mode": "dated",
+   "notes": "Found in Londonist's Nov and Dec roundup.",
+   "url": "https://londonist.com/london/art-and-photography/the-top-exhibitions-to-see-in-london-november-and-december-2026"
+  },
+  {
+   "name": "John Boaz: Rivers of Living Water",
+   "where": "Saatchi Gallery, Chelsea",
+   "opens": "2027-01-14",
+   "closes": "2027-02-21",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Gallery 2. No pre-booking.",
+   "url": "https://www.saatchigallery.com/whats-on/upcoming"
+  },
+  {
+   "name": "Good Eye Projects 2027",
+   "where": "Saatchi Gallery, Chelsea",
+   "opens": "2027-01-14",
+   "closes": "2027-02-21",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Gallery 1. No pre-booking.",
+   "url": "https://www.saatchigallery.com/whats-on/upcoming"
+  },
+  {
+   "name": "Ian Curtis: Insight",
+   "where": "Saatchi Gallery, Chelsea",
+   "opens": "2027-02-25",
+   "closes": "2027-04-04",
+   "type": "Exhibition",
+   "price": "Free",
+   "mode": "dated",
+   "notes": "Gallery 1. No pre-booking.",
+   "url": "https://www.saatchigallery.com/whats-on/upcoming"
+  },
+  {
+   "name": "Dayanita Singh",
+   "where": "Barbican Centre (The Curve)",
+   "opens": "2027-03-10",
+   "closes": "2027-05-23",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From the Barbican's 2027 programme. Prices not announced, tickets go on sale nearer the time.",
+   "url": "https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726"
+  },
+  {
+   "name": "Characters of Fashion",
+   "where": "Barbican Art Gallery",
+   "opens": "2027-04-15",
+   "closes": "2027-08-29",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From the Barbican's 2027 programme. Prices not announced.",
+   "url": "https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726"
+  },
+  {
+   "name": "Ximena Garrido-Lecca",
+   "where": "Barbican Centre (Sculpture Court)",
+   "opens": "2027-05-06",
+   "closes": "2027-08-01",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From the Barbican's 2027 programme. Prices not announced.",
+   "url": "https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726"
+  },
+  {
+   "name": "Magdalene Odundo",
+   "where": "Barbican Centre (Lakeside Gallery)",
+   "opens": "2027-09-02",
+   "closes": "2028-01-09",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From the Barbican's 2027 programme. Prices not announced.",
+   "url": "https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726"
+  },
+  {
+   "name": "Alice Adams",
+   "where": "Barbican Art Gallery",
+   "opens": "2027-10-07",
+   "closes": "2028-02-06",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From the Barbican's 2027 programme. Prices not announced.",
+   "url": "https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726"
+  },
+  {
+   "name": "Smithsonian Starstruck",
+   "where": "South Kensington (Science Museum, per Fever)",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £18.97",
+   "mode": "always",
+   "notes": "Immersive space experience that has just opened. Fever lists 19 Dec to 31 Jan from £18.97. Immersive Rumours lists it as open-ended from £24.",
+   "url": "https://feverup.com/en/london"
+  },
+  {
+   "name": "Body Worlds: The Anatomy of Happiness",
+   "where": "Check (venue not stated on Fever)",
+   "opens": null,
+   "closes": "2027-03-21",
+   "type": "Exhibition",
+   "price": "from £19.80",
+   "mode": "dated",
+   "notes": "Fever lists 19 Dec to 21 Mar. Visit London lists Body Worlds at the London Pavilion, but I couldn't confirm this show is there.",
+   "url": "https://feverup.com/en/london"
+  },
+  {
+   "name": "Serial Killer Speakeasy",
+   "where": "The Great Hall, Barts",
+   "opens": "2027-02-06",
+   "closes": "2027-03-27",
+   "type": "Cocktail experience",
+   "price": "from £50.40",
+   "mode": "dated",
+   "notes": "True-crime cocktail evening, listed on Fever. I couldn't confirm an age limit. A separate Jack the Ripper night is at Crypt on the Green on 19 Dec (from £39.90).",
+   "url": "https://feverup.com/en/london"
+  },
+  {
+   "name": "The Jury Experience: The Deadly Boat Ride",
+   "where": "Check (on a boat, venue not stated)",
+   "opens": "2027-01-29",
+   "closes": "2027-02-13",
+   "type": "Immersive",
+   "price": "from £38.85",
+   "mode": "dated",
+   "notes": "Listed on Fever.",
+   "url": "https://feverup.com/en/london"
+  },
+  {
+   "name": "Tiddley Pom! (cockney sing-along and comedy séance)",
+   "where": "Wapping",
+   "opens": "2027-02-10",
+   "closes": "2027-02-10",
+   "type": "Pop-up",
+   "price": null,
+   "mode": "dated",
+   "notes": "Single date, listed by The Nudge. I couldn't confirm an age limit or price.",
+   "url": "https://thenudge.com"
+  },
+  {
+   "name": "The Light Festival",
+   "where": "Battersea Power Station",
+   "opens": "2027-01-21",
+   "closes": "2027-02-21",
+   "type": "Light trail",
+   "price": null,
+   "mode": "dated",
+   "notes": "Light installations along the Thames. Only The Nudge lists these dates and I couldn't confirm them elsewhere. Earlier editions were free.",
+   "url": "https://thenudge.com/the-light-festival/"
+  },
+  {
+   "name": "Everest: The First Ascent",
+   "where": "Camden Town",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £21.50",
+   "mode": "always",
+   "notes": "VR exhibition. Fever lists 19 Dec to 21 Feb from £21.50. Immersive Rumours lists it as open-ended from £34.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Colosseum: The Legendary Arena",
+   "where": "Camden Town",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £23",
+   "mode": "always",
+   "notes": "Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Prison Island",
+   "where": "Holloway Road (Fever also lists Westfield London and Islington)",
+   "opens": null,
+   "closes": null,
+   "type": "Games",
+   "price": "from £21.94",
+   "mode": "always",
+   "notes": "Multi-challenge experiences. Immersive Rumours lists Holloway Road from £27.90. Fever lists Westfield London from £21.94 and Islington from £29.30, 19 Dec to 31 Mar.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Arcade Arena",
+   "where": "Lambeth North",
+   "opens": null,
+   "closes": null,
+   "type": "Games",
+   "price": "from £30",
+   "mode": "always",
+   "notes": "Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Boom Lab",
+   "where": "Old Street / Shoreditch",
+   "opens": null,
+   "closes": null,
+   "type": "Games",
+   "price": "from £26.90",
+   "mode": "always",
+   "notes": "Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "BuzzAttack",
+   "where": "Hoxton",
+   "opens": null,
+   "closes": null,
+   "type": "Games",
+   "price": "from £16.90",
+   "mode": "always",
+   "notes": "Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Race Across the World: The Experience",
+   "where": "Green Park (West End) and Liverpool Street (City)",
+   "opens": null,
+   "closes": null,
+   "type": "Games",
+   "price": "from £25",
+   "mode": "always",
+   "notes": "Two London sites, listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "The Paddington Bear Experience",
+   "where": "Waterloo",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £34",
+   "mode": "always",
+   "notes": "Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Bubble Planet",
+   "where": "Wembley Park",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £19.90",
+   "mode": "always",
+   "notes": "Pastel indoor play space aimed at kids (Secret London). Fever lists 19 Dec to 31 Mar from £23.90.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Faulty Towers: The Dining Experience",
+   "where": "Russell Square",
+   "opens": null,
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £65.50",
+   "mode": "always",
+   "notes": "Listed as a dining experience by Immersive Rumours.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "The Murdér Express Part Deux: The Jewel of the Empire",
+   "where": "Bethnal Green",
+   "opens": null,
+   "closes": "2027-01-03",
+   "type": "Immersive",
+   "price": "from £74",
+   "mode": "dated",
+   "notes": "Dining experience. Closes soon.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "The Murdér Express Part Deux: Journey into the Shadows",
+   "where": "London Bridge",
+   "opens": "2027-02-04",
+   "closes": null,
+   "type": "Immersive",
+   "price": "from £99",
+   "mode": "dated",
+   "notes": "Dining experience. Immersive Rumours flags it as new.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
+  },
+  {
+   "name": "Jill's Tupperware Party",
+   "where": "Caledonian Road",
+   "opens": "2027-03-04",
+   "closes": "2027-03-06",
+   "type": "Immersive",
+   "price": "from £20",
+   "mode": "dated",
+   "notes": "Three dates only. Listed by Immersive Rumours. Details not checked.",
+   "url": "https://www.immersiverumours.com/current-shows-london"
   }
  ],
  "artistShows": [
@@ -1566,6 +2006,104 @@
    "artist": "Banksy",
    "city": "Vienna",
    "country": "Austria"
+  },
+  {
+   "name": "Henri Matisse: The World in a Room",
+   "where": "MUDEC, Milan",
+   "opens": "2026-10-08",
+   "closes": "2027-02-21",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "About 100 works on Matisse and non-European cultures. Dates from a search summary, not the venue page: confirm.",
+   "url": "https://www.finestresullarte.info/en/exhibitions/milan-an-exhibition-at-mudec-on-matisse-and-his-dialogue-with-non-european-cultures",
+   "artist": "Henri Matisse",
+   "city": "Milan",
+   "country": "Italy"
+  },
+  {
+   "name": "BANKSY and Street Art",
+   "where": "Arsenali Repubblicani, Pisa",
+   "opens": "2026-12-26",
+   "closes": "2027-05-16",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "Group street-art show billed around Banksy; Keith Haring and Shepard Fairey also featured. Check whether originals.",
+   "url": "https://www.finestresullarte.info/en/exhibitions/banksy-and-street-art-in-pisa-the-stars-of-urban-art-at-the-arsenali-repubblicani",
+   "artist": "Banksy",
+   "city": "Pisa",
+   "country": "Italy"
+  },
+  {
+   "name": "Ali Smith on Edvard Munch – The Door of the Story",
+   "where": "MUNCH, Oslo",
+   "opens": "2027-07-01",
+   "closes": "2027-10-10",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "From MUNCH's 2027 programme.",
+   "url": "https://www.mynewsdesk.com/munchmuseet/pressreleases/munch-announces-2027-exhibition-programme-3473724",
+   "artist": "Edvard Munch",
+   "city": "Oslo",
+   "country": "Norway"
+  },
+  {
+   "name": "Ich bin die Phantasie (I Am Imagination)",
+   "where": "Check, Lucerne",
+   "opens": "2027-07-03",
+   "closes": "2027-11-14",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "Her link with anthroposophy and Switzerland. Venue not named in the listing (Lucerne 6002); confirm.",
+   "url": "https://www.e-flux.com/announcements/6788734/annual-programme-2027",
+   "artist": "Hilma af Klint",
+   "city": "Lucerne",
+   "country": "Switzerland"
+  },
+  {
+   "name": "A Call to Art: William Morris and the Pre-Raphaelites",
+   "where": "Fitzwilliam Museum, Cambridge",
+   "opens": "2026-10-23",
+   "closes": "2027-05-03",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "Morris with the Pre-Raphaelites. Cambridge, not a big city, but a major museum.",
+   "url": "https://fitzmuseum.cam.ac.uk/plan-your-visit/exhibitions/a-call-to-art-william-morris-and-the-pre-raphaelites",
+   "artist": "William Morris",
+   "city": "Cambridge",
+   "country": "United Kingdom"
+  },
+  {
+   "name": "Marc Chagall",
+   "where": "Stedelijk Museum, Amsterdam",
+   "opens": null,
+   "closes": null,
+   "type": "Exhibition",
+   "price": null,
+   "mode": "check",
+   "notes": "First Chagall monograph at the Stedelijk since 1956, with Centre Pompidou and the Grand Palais. Reported mid-May to end Aug 2027; exact dates not found.",
+   "url": "https://www.stedelijk.nl/en/exhibitions/marc-chagall-en",
+   "artist": "Marc Chagall",
+   "city": "Amsterdam",
+   "country": "Netherlands"
+  },
+  {
+   "name": "New York Superstars: Basquiat, Haring, Warhol and the icons of the 1980s",
+   "where": "Casa Cavazzini, Udine",
+   "opens": null,
+   "closes": "2027-05-02",
+   "type": "Exhibition",
+   "price": null,
+   "mode": "dated",
+   "notes": "Themed group show. Details from a German travel listing only; opening date and title wording to confirm.",
+   "url": "https://www.merian.de/europa/kunstausstellungen-2027",
+   "artist": "Jean-Michel Basquiat & Keith Haring & Andy Warhol",
+   "city": "Udine",
+   "country": "Italy"
   }
  ]
 }
